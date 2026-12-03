@@ -1,0 +1,6 @@
+bot_v005_shortlist.js seed= 1 n=33 LOSE    ctrl=0/31 turns=33 avg=  1.7ms max=  17ms invalid=105
+bot_v005_shortlist.js seed= 2 n=23 WIN     ctrl=19/4 turns=23 avg=  2.0ms max=  10ms invalid=50
+bot_v005_shortlist.js seed= 3 n=46 WIN     ctrl=32/11 turns=46 avg=  4.4ms max=  14ms invalid=0
+bot_v005_shortlist.js seed= 4 n=46 WIN     ctrl=44/2 turns=46 avg=  3.4ms max=  22ms invalid=90
+bot_v005_shortlist.js seed= 5 n=48 LOSE    ctrl=2/45 turns=48 avg=  2.3ms max=  19ms invalid=0
+SUMMARY wins=3 losses=2 draws=0 invalid=245 max_ms=22

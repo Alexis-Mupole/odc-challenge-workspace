@@ -1,0 +1,12 @@
+version,opponent,game_id,result,score,turns,max_time_ms,invalid_actions,crashes
+v004,default,933975042,LOSS,14-24,40,878,0,0
+v005,default,933991020,WIN,21-19,40,843,0,0
+v006,default,934000792,DRAW,18-18,38,820,0,0
+v006,default,934003834,WIN,29-10,40,720,0,0
+v007,default,934012437,WIN,20-14,34,728,0,0
+v007,default,934012585,LOSS,8-22,30,860,0,0
+v007,default,934012653,LOSS,17-20,38,722,0,0
+v008,default,934017606,WIN,15-3,30,898,0,0
+v008,default,934017760,WIN,38-0,40,893,0,0
+v008,default,934017798,WIN,64-17,81,872,0,0
+v008,default,934017924,WIN,30-8,40,829,0,0

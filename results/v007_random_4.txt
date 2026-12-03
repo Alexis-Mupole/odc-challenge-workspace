@@ -1,0 +1,5 @@
+bot.js seed= 1 n=33 WIN     ctrl=33/0 turns=13 avg=  2.0ms max=   8ms invalid=0(me=0 opp=0)
+bot.js seed= 2 n=23 WIN     ctrl=23/0 turns=17 avg=  1.2ms max=   3ms invalid=0(me=0 opp=0)
+bot.js seed= 3 n=46 WIN     ctrl=46/0 turns=12 avg=  3.6ms max=  14ms invalid=0(me=0 opp=0)
+bot.js seed= 4 n=46 WIN     ctrl=46/0 turns=30 avg=  1.4ms max=   7ms invalid=20(me=0 opp=20)
+SUMMARY wins=4 losses=0 draws=0 invalid_me=0 invalid_opp=20 max_ms=14
